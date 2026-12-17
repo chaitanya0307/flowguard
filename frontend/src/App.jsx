@@ -6,6 +6,7 @@ import Register from './pages/auth/Register.jsx'
 import EmployeeDashboard from './pages/employee/EmployeeDashboard.jsx'
 import MyIssues from './pages/employee/MyIssues.jsx'
 import NewIssue from './pages/employee/NewIssue.jsx'
+import Verifications from './pages/employee/Verifications.jsx'
 import PagePlaceholder from './pages/PagePlaceholder.jsx'
 import { navigation } from './config/navigation.js'
 
@@ -15,6 +16,7 @@ const pageComponents = {
   employee: EmployeeDashboard,
   'employee/new-issue': NewIssue,
   'employee/issues': MyIssues,
+  'employee/verifications': Verifications,
 }
 
 function App() {

@@ -38,6 +38,22 @@ export const employeeIssues = [
     assignedTo: 'Priya Nair',
     createdAt: hoursFromNow(-30),
     dueAt: hoursFromNow(18),
+    resolvedAt: hoursFromNow(-2),
+    resolutionNote:
+      'Replaced the battery pack and recalibrated the power settings. The laptop now lasts about 8 hours on a full charge.',
+  },
+  {
+    id: 'FG-1036',
+    title: 'Wi-Fi drops in meeting room B',
+    category: 'Network',
+    priority: 'Medium',
+    status: 'Pending Verification',
+    assignedTo: 'Karan Shah',
+    createdAt: hoursFromNow(-40),
+    dueAt: hoursFromNow(8),
+    resolvedAt: hoursFromNow(-1),
+    resolutionNote:
+      'Updated the access point firmware and moved it to a less crowded channel. No drops during a two-hour test call.',
   },
   {
     id: 'FG-1031',

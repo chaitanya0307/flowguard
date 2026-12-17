@@ -1,0 +1,64 @@
+.agent-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.agent-card--risk {
+  border-left: 4px solid var(--color-amber);
+}
+
+.agent-card--breached {
+  border-left: 4px solid var(--color-red);
+}
+
+.agent-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.agent-card__id {
+  font-weight: 600;
+  color: var(--color-slate);
+}
+
+.agent-card__meta {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.agent-card__sla {
+  margin-left: auto;
+}
+
+.agent-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.reopen-note {
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-amber-tint);
+  border-left: 3px solid var(--color-amber);
+  border-radius: var(--radius-sm);
+}
+
+.reopen-note__label {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.resolve-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--color-border);
+}

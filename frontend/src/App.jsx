@@ -3,6 +3,7 @@ import AuthLayout from './layouts/AuthLayout.jsx'
 import DashboardLayout from './layouts/DashboardLayout.jsx'
 import Login from './pages/auth/Login.jsx'
 import Register from './pages/auth/Register.jsx'
+import AgentDashboard from './pages/agent/AgentDashboard.jsx'
 import EmployeeDashboard from './pages/employee/EmployeeDashboard.jsx'
 import MyIssues from './pages/employee/MyIssues.jsx'
 import NewIssue from './pages/employee/NewIssue.jsx'
@@ -17,6 +18,7 @@ const pageComponents = {
   'employee/new-issue': NewIssue,
   'employee/issues': MyIssues,
   'employee/verifications': Verifications,
+  agent: AgentDashboard,
 }
 
 function App() {

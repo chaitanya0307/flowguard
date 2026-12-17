@@ -1,0 +1,95 @@
+.breach-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.filter-tab {
+  padding: 8px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-white);
+  color: var(--color-text);
+  font: inherit;
+  font-size: var(--text-sm);
+  cursor: pointer;
+}
+
+.filter-tab:hover {
+  border-color: var(--color-teal);
+}
+
+.filter-tab--active {
+  background: var(--color-navy);
+  border-color: var(--color-navy);
+  color: var(--color-white);
+}
+
+.breach-rule {
+  font-size: var(--text-sm);
+}
+
+.breach-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.breach-scroll {
+  overflow-x: auto;
+}
+
+.breach-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.breach-table th {
+  padding: var(--space-3) var(--space-4);
+  text-align: left;
+  white-space: nowrap;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.breach-table td {
+  padding: var(--space-3) var(--space-4);
+  vertical-align: middle;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.breach-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.breach-table__title {
+  min-width: 220px;
+}
+
+.breach-unassigned {
+  font-weight: 600;
+  color: var(--color-red);
+}
+
+.breach-empty {
+  padding: var(--space-5);
+  color: var(--color-text-muted);
+}
+
+.demo-note {
+  margin-top: var(--space-4);
+  font-size: var(--text-sm);
+}

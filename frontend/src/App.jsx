@@ -9,6 +9,7 @@ import MyIssues from './pages/employee/MyIssues.jsx'
 import NewIssue from './pages/employee/NewIssue.jsx'
 import Verifications from './pages/employee/Verifications.jsx'
 import ManagerDashboard from './pages/manager/ManagerDashboard.jsx'
+import SlaBreaches from './pages/manager/SlaBreaches.jsx'
 import PagePlaceholder from './pages/PagePlaceholder.jsx'
 import { navigation } from './config/navigation.js'
 
@@ -21,6 +22,7 @@ const pageComponents = {
   'employee/verifications': Verifications,
   agent: AgentDashboard,
   manager: ManagerDashboard,
+  'manager/breaches': SlaBreaches,
 }
 
 function App() {

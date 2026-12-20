@@ -4,6 +4,7 @@ import DashboardLayout from './layouts/DashboardLayout.jsx'
 import Login from './pages/auth/Login.jsx'
 import Register from './pages/auth/Register.jsx'
 import AdminDashboard from './pages/admin/AdminDashboard.jsx'
+import ManageUsers from './pages/admin/ManageUsers.jsx'
 import AgentDashboard from './pages/agent/AgentDashboard.jsx'
 import EmployeeDashboard from './pages/employee/EmployeeDashboard.jsx'
 import MyIssues from './pages/employee/MyIssues.jsx'
@@ -29,6 +30,7 @@ const pageComponents = {
   'manager/escalations': Escalations,
   'manager/analytics': Analytics,
   admin: AdminDashboard,
+  'admin/users': ManageUsers,
 }
 
 function App() {

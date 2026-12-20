@@ -8,6 +8,7 @@ import EmployeeDashboard from './pages/employee/EmployeeDashboard.jsx'
 import MyIssues from './pages/employee/MyIssues.jsx'
 import NewIssue from './pages/employee/NewIssue.jsx'
 import Verifications from './pages/employee/Verifications.jsx'
+import Escalations from './pages/manager/Escalations.jsx'
 import ManagerDashboard from './pages/manager/ManagerDashboard.jsx'
 import SlaBreaches from './pages/manager/SlaBreaches.jsx'
 import PagePlaceholder from './pages/PagePlaceholder.jsx'
@@ -23,6 +24,7 @@ const pageComponents = {
   agent: AgentDashboard,
   manager: ManagerDashboard,
   'manager/breaches': SlaBreaches,
+  'manager/escalations': Escalations,
 }
 
 function App() {

@@ -1,0 +1,66 @@
+.rules-section {
+  margin-bottom: var(--space-5);
+}
+
+.rule-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-4);
+}
+
+.rule-input {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.rule-input__control {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.rule-input__field {
+  width: 100px;
+}
+
+.rule-input__field--error {
+  border-color: var(--color-red);
+}
+
+.rule-input__unit {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.rules-saved {
+  margin-bottom: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-mint);
+  border-left: 3px solid var(--color-teal);
+  border-radius: var(--radius-sm);
+}
+
+.rules-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.rules-actions .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.rules-problems {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-red);
+}
+
+.rules-dirty {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}

@@ -1,0 +1,62 @@
+.admin-grid {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: var(--space-5);
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .admin-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.activity-card {
+  min-width: 0;
+}
+
+.activity-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.activity-list {
+  display: flex;
+  flex-direction: column;
+  margin: var(--space-4) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.activity-item {
+  display: flex;
+  gap: var(--space-3);
+  padding: var(--space-3) 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.activity-item:first-child {
+  padding-top: 0;
+  border-top: none;
+}
+
+.activity-item__dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  margin-top: 7px;
+  border-radius: 50%;
+  background: var(--color-teal);
+}
+
+.activity-item__dot--system {
+  background: var(--color-slate);
+}
+
+.activity-item__time {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}

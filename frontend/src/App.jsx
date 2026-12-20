@@ -3,6 +3,7 @@ import AuthLayout from './layouts/AuthLayout.jsx'
 import DashboardLayout from './layouts/DashboardLayout.jsx'
 import Login from './pages/auth/Login.jsx'
 import Register from './pages/auth/Register.jsx'
+import AdminDashboard from './pages/admin/AdminDashboard.jsx'
 import AgentDashboard from './pages/agent/AgentDashboard.jsx'
 import EmployeeDashboard from './pages/employee/EmployeeDashboard.jsx'
 import MyIssues from './pages/employee/MyIssues.jsx'
@@ -27,6 +28,7 @@ const pageComponents = {
   'manager/breaches': SlaBreaches,
   'manager/escalations': Escalations,
   'manager/analytics': Analytics,
+  admin: AdminDashboard,
 }
 
 function App() {
